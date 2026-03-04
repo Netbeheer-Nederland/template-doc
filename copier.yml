@@ -1,0 +1,20 @@
+_answers_file: .copier-answers.yml
+
+name:
+  type: str
+  help: Name of the project…
+  placeholder: name
+title:
+  type: str
+  help: Title of the project…
+  placeholder: Name
+description:
+  type: str
+  help: Describe what the project is about…
+  placeholder: Short paragraph or sentence describing the scope or context
+git_protocol:
+  type: str
+  help: Communication protocol to use with GitHub
+  choices:
+    - SSH
+    - HTTPS
